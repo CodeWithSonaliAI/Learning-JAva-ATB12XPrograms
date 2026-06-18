@@ -2,7 +2,7 @@ package Exception_Tasks;
 
 public class CodingChallenge1 {
     public static void main(String[] args) {
-        int age=16;
+        int age=15;
         try {
             if (age < 18) {
                 throw new Exception("InvalidAgeException: Age must be 18 or older");
