@@ -11,7 +11,7 @@ public class EX1_Take_Input_from_user {
         String name= scanner.nextLine();
         System.out.println("Enter Age");
         int age= scanner.nextInt();
-        System.out.println("Hello! "+name+".You're age is "+age+".");
+        System.out.println("Hello!! "+name+".You're age is "+age+".");
         scanner.close();
     }
 }
