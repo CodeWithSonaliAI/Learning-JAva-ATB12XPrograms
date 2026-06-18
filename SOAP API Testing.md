@@ -3,7 +3,7 @@
 
 | Test Case ID  | Test Case Name                  | Preconditions                | Test Steps                                      | Test Data     | Expected Result               | Actual Result | Status (Pass/Fail) | Remarks                      |
 | ------------- | ------------------------------- | ---------------------------- | ----------------------------------------------- | ------------- | ----------------------------- | ------------- | ------------------ | ---------------------------- |
-| TC\_ISBN\_001 | Validate correct ISBN10 number  | Service is up                | Send SOAP request with `sISBN = 0306406152`     | `0306406152`  | `IsValidISBN10Result = true`  | —             | —                  | Valid ISBN test              |
+| TC\_ISBN\_001 | Validate correct ISBN10 number  | Service is Up                | Send SOAP request with `sISBN = 0306406152`     | `0306406152`  | `IsValidISBN10Result = true`  | —             | —                  | Valid ISBN test              |
 | TC\_ISBN\_002 | Validate ISBN10 ending with 'X' | Service is available         | Send SOAP request with `sISBN = 097522980X`     | `097522980X`  | `IsValidISBN10Result = true`  | —             | —                  | Valid ISBN with checksum 'X' |
 | TC\_ISBN\_003 | Invalid ISBN10 (wrong checksum) | Service should return false  | Send SOAP request with `sISBN = 0306406153`     | `0306406153`  | `IsValidISBN10Result = false` | —             | —                  | Invalid checksum             |
 | TC\_ISBN\_004 | Short input (9 digits)          | None                         | Send SOAP request with `sISBN = 123456789`      | `123456789`   | `IsValidISBN10Result = false` | —             | —                  | Too short                    |
